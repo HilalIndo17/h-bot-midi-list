@@ -2,27 +2,27 @@
   "midis": [
     {
       "name": "Alan Walker - The Spectre",
-      "url": "https://github.com/HilalIndo17/h-bot-midi-list/raw/refs/heads/main/midi/Alan%20Walker%20-%20The%20Spectre.mid"
+      "url": "https://raw.githubusercontent.com/HilalIndo17/h-bot-midi-list/main/midi/Alan%20Walker%20-%20The%20Spectre.mid"
     },
     {
       "name": "Bad Apple!!",
-      "url": "https://github.com/HilalIndo17/h-bot-midi-list/raw/refs/heads/main/midi/Bad%20Apple!!.mid"
+      "url": "https://raw.githubusercontent.com/HilalIndo17/h-bot-midi-list/main/midi/Bad%20Apple!!.mid"
     },
     {
       "name": "Black Midi - Bad Apple v2 17",
-      "url": "https://github.com/HilalIndo17/h-bot-midi-list/raw/refs/heads/main/midi/Black%20Midi%20-%20Bad%20Apple%20v2%2017.mid"
+      "url": "https://raw.githubusercontent.com/HilalIndo17/h-bot-midi-list/main/midi/Black%20Midi%20-%20Bad%20Apple%20v2%2017.mid"
     },
     {
       "name": "Black Midi - Bad Apple",
-      "url": "https://github.com/HilalIndo17/h-bot-midi-list/raw/refs/heads/main/midi/Black%20Midi%20-%20Bad%20Apple.mid"
+      "url": "https://raw.githubusercontent.com/HilalIndo17/h-bot-midi-list/main/midi/Black%20Midi%20-%20Bad%20Apple.mid"
     },
     {
       "name": "River Flows in You",
-      "url": "https://github.com/HilalIndo17/h-bot-midi-list/raw/refs/heads/main/midi/River%20Flows%20In%20You.mid"
+      "url": "https://raw.githubusercontent.com/HilalIndo17/h-bot-midi-list/main/midi/River%20Flows%20In%20You.mid"
     },
     {
       "name": "Deblacked - Tau 2.5.9",
-      "url": "https://github.com/HilalIndo17/h-bot-midi-list/raw/refs/heads/main/midi/tau2.5.9.mid"
+      "url": "https://raw.githubusercontent.com/HilalIndo17/h-bot-midi-list/main/midi/tau2.5.9.mid"
     }
   ]
 }
